@@ -1,9 +1,7 @@
 # Investigating with Splunk — TryHackMe
-
-**Difficulty:** Medium  
+ 
 **Platform:** TryHackMe  
 **Category:** SIEM Investigation | Threat Detection | Windows Forensics  
-**Status:** Completed ✅
 
 ---
 
